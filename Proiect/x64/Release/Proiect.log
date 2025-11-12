@@ -1,0 +1,20 @@
+﻿  Camera.cpp
+  main.cpp
+D:\Facultate\PG2024\Proiect\Proiect\main.cpp(159,11): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\Facultate\PG2024\Proiect\Proiect\main.cpp(160,11): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\Facultate\PG2024\Proiect\Proiect\main.cpp(164,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Facultate\PG2024\Proiect\Proiect\main.cpp(165,16): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\Facultate\PG2024\Proiect\Proiect\main.cpp(166,10): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\Facultate\PG2024\Proiect\Proiect\main.cpp(167,10): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  Mesh.cpp
+  Model3D.cpp
+  Shader.cpp
+  SkyBox.cpp
+  stb_image.cpp
+  tiny_obj_loader.cpp
+  Window.cpp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 1809 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  Proiect.vcxproj -> D:\Facultate\PG2024\Proiect\x64\Release\Proiect.exe
